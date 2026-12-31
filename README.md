@@ -120,6 +120,9 @@ th02-course-api/
     └── 05-loi-ket-noi.png
 ```
 
-## 9. Kết luận
+## 9. Link Expo:
+- link : https://snack.expo.dev/@dai2121/th02-course-api
+
+## 10. Kết luận
 
 Ứng dụng hoàn thành các chức năng chính của bài thực hành TH02, bao gồm kết nối REST API, hiển thị danh sách, tìm kiếm, tải lại dữ liệu và xử lý trạng thái tải hoặc lỗi kết nối. Qua bài thực hành, củng cố kiến thức về React Native, JavaScript bất đồng bộ và cách làm việc với REST API.
